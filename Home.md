@@ -5,3 +5,4 @@
 ![coffee-5](https://github.com/WesleyEdwards/Dan-s-Frappe-Hell/assets/97990557/eef7775d-1bb2-4e82-ac8a-dc668e69bf3f)
 ![coffee-6](https://github.com/WesleyEdwards/Dan-s-Frappe-Hell/assets/97990557/452336fb-82b1-490f-b05e-7315562d8bff)
 ![coffee-7](https://github.com/WesleyEdwards/Dan-s-Frappe-Hell/assets/97990557/b9358428-b5e2-4464-80cd-1cd6fd5b220b)
+![dan-logo](https://github.com/WesleyEdwards/Dan-s-Frappe-Hell/assets/97990557/7852eb33-5f00-45d7-90cc-eeaba048a7c6)
